@@ -191,3 +191,5 @@ address{font-style:normal;font:400 1.35rem/1.35 var(--display);color:var(--pine)
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media(max-width:430px){.top .wrap{padding:0 16px;gap:10px}.brand{gap:9px}.brand svg{width:34px;height:34px}.brand b{font-size:1.12rem}.brand small{letter-spacing:.3em}.menu summary{padding:0 12px}}
 @media(max-width:350px){.menu summary span{display:none}.brand small{display:none}}
+.ph-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;margin:0 auto;background:linear-gradient(160deg,var(--blush-l) 0%,var(--sand) 55%,var(--sage-l) 100%);box-shadow:inset 0 0 0 1.5px rgba(169,87,63,.25),0 30px 70px rgba(36,51,44,.12);text-align:center;padding:20px}
+.ph-empty svg{width:84px;height:60px}.ph-empty b{font:400 1.5rem var(--display);color:var(--pine)}
